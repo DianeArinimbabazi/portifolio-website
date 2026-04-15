@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html>
+<button onclick="toggleDarkMode()" class="mode-btn">
+    🌙 Toggle Dark/Light
+</button>
+<head>
+    <meta name="description" content="Diane Portfolio Website - Web Developer and IT Specialist">
+<meta name="keywords" content="HTML CSS JavaScript Portfolio Developer Rwanda">
+<meta name="author" content="Diane Arinimbabazi">
+    <title>Diane Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav class="navbar">
+
+   <div class="logo">
+        <img src="images/logo.png" alt="Logo">
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+        ☰
+    </div>
+
+    <div class="nav-links" id="navLinks">
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+
+    </div>
+
+</nav> 
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+    <div class="hero-container">
+
+        <!-- LEFT (IMAGE FIRST) -->
+        <div class="hero-image">
+            <img src="images/profile.jpg" alt="My Photo">
+        </div>
+
+        <!-- RIGHT (TEXT) -->
+        <div class="hero-text">
+            <h1>Hi, I'm Diane Arinimbabazi 👋</h1>
+
+            <h2>Business Information Technology Graduate</h2>
+
+            <p>
+                I build modern, responsive websites and solve real-world problems
+                using technology and creativity.
+            </p>
+
+            <a href="#projects" class="btn">View My Work</a>
+            <a href="cv/Diane_Arinimbabazi_Professional_CV.pdf" class="btn">Download CV</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <div class="about-container">
+
+        <!-- LEFT (IMAGE FIRST) -->
+        <div class="about-image">
+            <img src="images/about.jpg" alt="My Photo">
+        </div>
+
+        <!-- RIGHT (TEXT) -->
+        <div class="about-text">
+
+            <h3>Who I Am</h3>
+
+            <p>
+                I am a motivated Business Information Technology graduate
+                passionate about web development, cybersecurity, and building
+                modern digital solutions.
+            </p>
+
+            <p>
+                I enjoy learning new technologies and creating projects that
+                solve real-world problems.
+            </p>
+
+            <h3>What I Do</h3>
+            <p>
+                ✔ Frontend Development <br>
+                ✔ ICT Support <br>
+                ✔ Database Management <br>
+                ✔ Problem Solving
+            </p>
+
+            <a href="cv/Diane_Arinimbabazi_Professional_CV.pdf" download class="btn">
+                📄 Download CV
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills-section">
+    <h2>Skills & Expertise</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill">
+            <span>HTML</span>
+            <div class="bar"><div style="width:90%"></div></div>
+        </div>
+
+        <div class="skill">
+            <span>CSS</span>
+            <div class="bar"><div style="width:85%"></div></div>
+        </div>
+
+        <div class="skill">
+            <span>JavaScript</span>
+            <div class="bar"><div style="width:75%"></div></div>
+        </div>
+
+        <div class="skill">
+            <span>Cybersecurity</span>
+            <div class="bar"><div style="width:80%"></div></div>
+        </div>
+
+    </div>
+</section>
+<section id="ai" class="section ai-box">
+
+    <h2>AI Career Assistant 🤖</h2>
+
+    <p class="ai-subtitle">
+    </p>
+
+<section class="ai-section">
+
+    <div class="ai-card">
+
+        <h2>AI Career Assistant</h2>
+        <p>Select your interest and get personalized guidance</p>
+
+        <div class="ai-controls">
+
+            <select id="interest">
+                <option value="">Select your interest</option>
+                <option value="web">Web Development</option>
+                <option value="cyber">Cybersecurity</option>
+                <option value="data">Data & AI</option>
+            </select>
+
+            <button onclick="recommend()" class="btn">
+                Generate Advice
+            </button>
+
+        </div>
+
+        <div id="ai-result" class="ai-result"></div>
+
+    </div>
+    <script>
+function typeWriter(text, elementId, speed = 30) {
+    let i = 0;
+    const element = document.getElementById(elementId);
+    element.innerHTML = "";
+
+    function typing() {
+        if (i < text.length) {
+            element.innerHTML += text.charAt(i);
+            i++;
+            setTimeout(typing, speed);
+        }
+    }
+
+    typing();
+}
+</script>
+
+</section>
+
+<!-- PROJECTS -->
+ <section id="projects" class="projects-section"></section>
+    <h2>Featured Projects</h2>
+
+    <div class="project-grid">
+
+        <div class="card">
+            <img src="images/project.jpg" alt="Pharmacy System">
+            <h3>Pharmacy System</h3>
+            <p>PHP & MySQL system for managing medicine stock.</p>
+
+            <a href="https://github.com/DianeArinimbabazi/pharmacy-system"
+               target="_blank"
+               class="btn">
+               🔗 GitHub Code
+            </a>
+        </div>
+        <div class="card">
+            <img src="images/portifolio.jpg" alt="Portfolio Website">
+            <h3>Portfolio Website</h3>
+            <p>Responsive personal portfolio using HTML, CSS & JS.</p>
+
+            <a href="https://https://github.com/DianeArinimbabazi/portfolio"
+               target="_blank"
+               class="btn">
+               🔗 GitHub Code
+            </a>
+        </div>
+
+    </div>
+    <script>
+function recommend() {
+    let interest = document.getElementById("interest").value;
+    let output = "";
+
+    if (interest === "web") {
+        output = "Start with HTML, CSS, and JavaScript. Then learn React and build real projects.";
+    } 
+    else if (interest === "cyber") {
+        output = "Learn networking, Linux, and ethical hacking basics. Practice on labs like TryHackMe.";
+    } 
+    else if (interest === "data") {
+        output = "Start with Python, then learn Pandas, SQL, and machine learning fundamentals.";
+    } 
+    else {
+        output = "Please select an interest first.";
+    }
+
+    typeWriter(output, "ai-result");
+}
+</script>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+
+    <h2 class="section-title">Experience</h2>
+
+    <div class="experience-container">
+
+        <!-- FREELANCE -->
+        <div class="experience-card">
+
+            <img src="images/mtn.jpg" alt="Freelance Icon">
+
+            <div class="experience-content">
+
+                <h3>Freelance Web Developer</h3>
+                <span>2024 - Present</span>
+
+                <p>
+                    Worked as a freelance developer building personal websites,
+                    portfolio systems, and small business web solutions.
+                    Focused on frontend development using HTML, CSS, and JavaScript.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- INTERNSHIP -->
+        <div class="experience-card">
+
+            <img src="images/nova.jpg" alt="Nova Services Logo">
+
+            <div class="experience-content">
+
+                <h3>IT Intern - Nova Services</h3>
+                <span>May 2025 - June 2025</span>
+
+                <p>
+                    Worked as an IT intern where I learned computer maintenance,
+                    networking basics, and system troubleshooting in a real working environment.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="testimonials" class="section">
+
+    <h2>Testimonials</h2>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+            <img src="images/test.jpg" alt="User">
+
+            <p>
+                “Diane demonstrated strong dedication during her internship.
+                She was very reliable, quick to learn new technologies,
+                and consistently delivered quality work in ICT support tasks.
+                Her problem-solving skills improved significantly over time.”
+            </p>
+
+            <h4>— Internship Supervisor</h4>
+        </div>
+
+        <div class="testimonial-card">
+            <img src="images/testmonials.jpg" alt="User">
+
+            <p>
+                “She is a great team player with excellent communication skills.
+                Diane actively participated in group tasks, helped others solve technical issues,
+                and showed a strong understanding of web development fundamentals.”
+            </p>
+
+            <h4>— Colleague</h4>
+        </div>
+
+        <div class="testimonial-card">
+            <img src="images/testmo.jpg" alt="User">
+
+            <p>
+                “Diane is highly motivated and passionate about technology.
+                She learns quickly, pays attention to detail, and is always willing to improve.
+                I highly recommend her for any software development or IT-related role.”
+            </p>
+
+            <h4>— Mentor</h4>
+        </div>
+
+    </div>
+
+</section>
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact-section">
+    <h2>Reach Out to Me</h2>
+
+    <div class="contact-links">
+
+        <a href="https://github.com/DianeArinimbabazi" target="_blank">
+            🐙 GitHub
+        </a>
+
+        <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank">
+            💼 LinkedIn
+        </a>
+
+        <a href="https://www.instagram.com/cest_juste_danox?igsh=NTY0Zzh6enhscTJk&utm_source=qr" target="_blank">
+            Instagram
+        </a>
+
+        <a href="mailto:arinidiannah@gmail.com">
+            📧 Email Me
+        </a>
+
+    </div>
+</section>
+<script src="script.js"></script>
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+
+</body>
+<footer>
+    <p>© 2026 Diane Arinimbabazi</p>
+</footer>
+</html>
